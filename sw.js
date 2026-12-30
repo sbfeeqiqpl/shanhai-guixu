@@ -1,5 +1,5 @@
 /* 山海归墟 PWA 离线缓存（自动生成，勿手改） */
-const CACHE = 'shanhai-1798533497';
+const CACHE = 'shanhai-1798617234';
 const PRECACHE = ["app_online.tar.gz", "cdn/0.9.3/cpython312/main.data", "cdn/0.9.3/cpython312/main.js", "cdn/0.9.3/cpython312/main.wasm", "cdn/0.9.3/cpythonrc.py", "cdn/0.9.3/empty.html", "cdn/0.9.3/empty.ogg", "cdn/0.9.3/pythons.js", "cdn/empty.html", "cdn/lib/dlfcn.js", "cdn/lib/index.html", "cdn/pythons.js", "cdn/vt.js", "cdn/vt/xterm-addon-image.js", "cdn/vt/xterm.css", "cdn/vt/xterm.js", "cdn/vtx.js", "favicon.png", "icon-180.png", "icon-192.png", "icon-512.png", "index.html"];
 
 self.addEventListener('install', (e) => {
