@@ -30,8 +30,9 @@ if (!window.Terminal) {
             document.getElementsByTagName("head")[0].appendChild(cssref)
     }
 
-    await import(xterm_cdn + "xterm.js")
-    await import(xterm_cdn + "xterm-addon-image.js")
+    // 先用 document.baseURI 把拼接路径解析成完整 URL，避免裸模块说明符在子目录部署下无法解析
+    await import(new URL(xterm_cdn + "xterm.js", document.baseURI).href)
+    await import(new URL(xterm_cdn + "xterm-addon-image.js", document.baseURI).href)
 
 
 } else {
